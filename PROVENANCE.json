@@ -1,0 +1,25 @@
+{
+  "service": "TraceLock LLP & SAIB 2026-11 Forensics",
+  "version": "1.0.0",
+  "date": "2026-12-18",
+  "primary_documents": [
+    {
+      "id": "IATA-GM-LLP-TCC-ED2-2026",
+      "title": "Guidance Material and Industry Framework for Life-Limited Parts (LLP) & Time Controlled Components (TCC) Traceability Documentation, Edition 2 (September 2026)",
+      "url": "https://www.iata.org/globalassets/iata/programs/operations-infrastructure/technical-operations/publications/gm_llp_tcc_traceability_documentation.pdf",
+      "sha256": "b1d33b6fdce4b80f3823c21c30e1897446291223ce62b7676b103e494d679d28"
+    },
+    {
+      "id": "FAA-AC-43-9D-ED-UPD-2026",
+      "title": "FAA Advisory Circular AC 43-9D — Maintenance Records and FAA Form 8130-3 Return to Service (2025-09-22, Editorial Update 2026-04-30)",
+      "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-9D_Ed_Upd.pdf",
+      "sha256": "9fe26941dda2f5bd8781ff3c6e477f7dcb0eab272de09fa4a96302979a09aae2"
+    },
+    {
+      "id": "SAIB-2026-11 / OC-EASA-2026002221",
+      "title": "Theft of Turbofan Engine Parts before Mutilation (EASA Mar 26, 2026; FAA SAIB Jun 8, 2026)",
+      "url": "https://www.easa.europa.eu/en/domains/aircraft-products/suspected-unapproved-parts/theft-turbofan-engine-parts-mutilation",
+      "note": "EASA attachment intentionally NOT redistributed; BYOD supported locally."
+    }
+  ]
+}
